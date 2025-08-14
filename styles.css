@@ -1,0 +1,3198 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #F8F9FF;
+}
+
+/* mobile device breakpoint */
+
+@media screen and (max-width: 476px) {
+
+    #navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    #navbar .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        background-color: transparent;
+    }
+
+    #navbar .logo p {
+        display: none;
+        align-items: center;
+        justify-content: start;
+        font-weight: 700;
+        font-size: 21px;
+        font-family: "Poppins";
+    }
+
+    #navbar .logo p span {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        font-weight: 400;
+        font-size: 21px;
+        font-family: "Poppins";
+    }
+
+    #navbar .navigation_menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        /* width: 100%;
+        height: auto; */
+        gap: 50px;
+    }
+
+    #navbar .navigation_menu>a {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        gap: 8px;
+        border-radius: 20px;
+        font-size: 16px;
+        font-weight: 600;
+        color: #009379;
+        background-color: #fff;
+        text-decoration: none;
+    }
+
+    #navbar .highlighted {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #navbar .highlighted a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px 50px;
+        gap: 8px;
+        border-radius: 20px;
+        font-size: 16px;
+        font-weight: 600;
+        text-align: center;
+        background-color: #E5F4F2;
+    }
+
+    #navbar .highlighted #btn1 {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        gap: 8px;
+        border-radius: 20px;
+        padding: 16px 50px;
+
+    }
+
+    #navbar .highlighted #btn1 span {
+        /* display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        background-color: transparent;
+        color: #009379;
+        text-align: center;
+        gap: 8px;
+        width: 93px;
+        height: 24px; */
+        visibility: hidden;
+        position: relative;
+
+    }
+
+    #navbar .highlighted #btn1 span::after {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        content: "How it works";
+        visibility: visible;
+        position: absolute;
+        font-size: 16px;
+        font-weight: 600;
+        color: #009379;
+        text-align: center;
+        width: 93px;
+        height: 24px;
+        top: 0;
+        left: 0;
+
+    }
+
+    #navbar .highlighted #btn2 {
+        display: none;
+    }
+
+    #navbar .highlighted #btn2 img {
+        display: none;
+
+    }
+
+    #page1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        padding-top: 60px 30px;
+        gap: 40px;
+
+    }
+
+    #page1>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        border-radius: 20px;
+        padding: 40px 30px;
+
+
+    }
+
+    #page1>div>h1>b {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 38px;
+        font-weight: 700;
+        font-family: "Poppins";
+
+    }
+
+    #page1>div>h3 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #2D2D2D;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: "Poppins";
+    }
+
+    #page1>div>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        padding-top: 16px;
+        padding-right: 50px;
+        padding-bottom: 16px;
+        padding-left: 50px;
+        border-radius: 20px;
+        border: none;
+        background-color: #009379;
+    }
+
+    #page1>div>button>span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #009379;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+
+    #logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding-top: 30px;
+        padding-right: 30px;
+        padding-left: 30px;
+        border-top-width: 1px;
+        border-bottom-width: 1px;
+    }
+
+    #logo>div {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: auto;
+
+        justify-content: space-between;
+        padding-top: 32px;
+        padding-bottom: 32px;
+        border-top: 1px solid #D8D8D8;
+        border-bottom: 1px solid #D8D8D8;
+    }
+
+    #logo>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 62.5px;
+
+    }
+
+    #features {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+        gap: 60px;
+        padding: 60px 30px;
+    }
+
+    #features .headline_subhead {
+        width: 100%;
+        height: auto;
+        gap: 20px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #features .headline_subhead #headline {
+        font-size: 38px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features .headline_subhead #subhead {
+        font-size: 16px;
+        font-weight: 400;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-family: "Muslin";
+    }
+
+    #features>.features_cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 30px;
+
+    }
+
+    #features>.features_cards>div {
+        justify-content: space-between;
+        padding: 40px 30px;
+        border-radius: 20px;
+        border-width: 1px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+        background-color: #fff;
+    }
+
+    #features>.features_cards>div>a>div {
+        gap: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: #fff;
+    }
+
+    #features>.features_cards>div>a>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>a>div>h2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        font-weight: 600;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features>.features_cards>div>a>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Mulish";
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>a>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 20px;
+        color: #009379;
+        border: none;
+        background-color: transparent;
+    }
+
+    #features>.features_cards>div>div {
+        gap: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+    }
+
+    #features>.features_cards>div>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>div>h2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        font-weight: 600;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features>.features_cards>div>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Mulish";
+
+    }
+
+    #features>.features_cards>div>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 20px;
+        color: #009379;
+        border: none;
+        background-color: transparent;
+    }
+
+    #metrics {
+        gap: 40px;
+        padding-top: 60px;
+        padding-right: 30px;
+        padding-bottom: 60px;
+        padding-left: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #metrics>div {
+        gap: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #metrics>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 38px;
+        font-weight: 700;
+        font-family: "Poppins";
+    }
+
+    #metrics>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Mulish";
+
+    }
+
+    #metrics>nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        background-color: #F2BFAF;
+    }
+
+
+    #metrics>nav>div {
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-template-rows: auto auto;
+        grid-gap: 20px;
+
+
+    }
+
+    #metrics>nav>div>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding-left: 20px;
+        border-left-width: 4px;
+        border-left-style: solid;
+        border-color: #F8D57E;
+
+    }
+
+    #metrics>nav>div>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 38Px;
+        font-weight: 700;
+        text-align: center;
+        font-family: "Poppins";
+    }
+
+    #metrics>nav>div>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 16Px;
+        font-weight: 400;
+        font-family: "Mulish";
+    }
+
+    #termonials {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 60px;
+        padding: 100px 32px;
+        background-color: #F8D57E;
+    }
+
+    #termonials>nav {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        background-color: #F8D57E;
+    }
+
+    #termonials>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 38px;
+        font-weight: 700;
+        background-color: #F8D57E
+    }
+
+    #termonials>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: #F8D57E;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Mulish";
+    }
+
+    #termonials>div {
+        width: 100%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+        border-radius: 20px;
+        padding: 40px 30px;
+
+        background-color: #F8D57E;
+    }
+
+    #termonials>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+        padding-top: 40px;
+        padding-right: 30px;
+        padding-bottom: 40px;
+        padding-left: 30px;
+        border-radius: 20px;
+        border-width: 1px;
+        background-color: #fff;
+    }
+
+    #termonials>div>nav>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 16px;
+        background-color: #fff;
+
+    }
+
+
+    #termonials>div>nav>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+
+    }
+
+    #termonials>div>nav>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-size: 21px;
+        font-weight: 600;
+        gap: 20px;
+        font-family: "Poppins";
+        background-color: #fff;
+    }
+
+    #termonials>div>nav>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-size: 14px;
+        font-weight: 600;
+        font-family: "Mulish";
+        background-color: #fff;
+    }
+
+    #termonials>div>nav>div>div {
+        gap: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: transparent;
+
+    }
+
+    #termonials>div>nav>div>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 5px;
+        background-color: transparent;
+
+
+    }
+
+    #termonials>div>nav>div>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Mulish";
+        background-color: transparent;
+    }
+
+    #teams {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 60px;
+        padding: 60px 30px;
+
+        background-color: #F8F9FF;
+    }
+
+    #teams>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        background-color: #F8F9FF;
+    }
+
+    #teams>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 38px;
+        font-weight: 600;
+        background-color: #F8F9FF;
+        font-family: "Poppins";
+    }
+
+    #teams>nav>p {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background-color: #F8F9FF;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Mulish";
+
+    }
+
+    #teams>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    #teams>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+        padding-top: 40px;
+        padding-right: 30px;
+        padding-bottom: 40px;
+        padding-left: 30px;
+        border-radius: 20px;
+        border-width: 1px;
+        background-color: #fff;
+    }
+
+    #teams>div>nav>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 16px;
+
+        background-color: #fff;
+    }
+
+    #teams>div>nav>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* flex-direction: column; */
+        border-radius: 100px;
+        background-color: #fff;
+
+    }
+
+    #teams>div>nav>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 21px;
+        font-weight: 600;
+        background-color: #fff;
+        font-family: "Poppins";
+    }
+
+    #teams>div>nav>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 21px;
+        font-weight: 400;
+        background-color: #fff;
+        font-family: "Mulish";
+    }
+
+    #teams>div>nav>#div1>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #fff;
+        font-family: "Mulish";
+    }
+
+    #teams>div>nav>#div2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        width: 255px;
+        height: 20px;
+        gap: 20px;
+
+        background-color: #fff;
+    }
+
+    #teams>div>nav>#div2>a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #009379;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration-line: none;
+        background-color: #fff;
+
+    }
+
+    #subscribe {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 200px;
+        padding: 30px 60px;
+
+        background-color: transparent;
+
+    }
+
+    #subscribe>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 40px;
+        padding-right: 30px;
+        padding-bottom: 40px;
+        padding-left: 30px;
+        border-radius: 20px;
+        background-color: #E5F4F2;
+
+    }
+
+    #subscribe>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        background-color: #E5F4F2;
+    }
+
+    #subscribe>div>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-family: "Poppins";
+        font-size: 28px;
+        font-weight: 600;
+        background-color: #E5F4F2;
+    }
+
+    #subscribe>div>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #E5F4F2;
+        font-family: "Mulish";
+    }
+
+    #subscribe>div>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        background-color: #E5F4F2;
+    }
+
+
+    #subscribe>div>div>input {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 260px;
+        height: 60px;
+        gap: 12px;
+        padding-top: 8px;
+        padding-right: 20px;
+        padding-bottom: 8px;
+        padding-left: 20px;
+        border-radius: 20px;
+        border-width: 1px;
+        background-color: #fff;
+
+    }
+
+    #subscribe>div>div>h6 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        padding-top: 16px;
+        padding-right: 50px;
+        padding-bottom: 16px;
+        padding-left: 50px;
+        border-radius: 20px;
+
+        background-color: #009379;
+    }
+
+    #subscribe>div>div>h6>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #009379;
+    }
+
+    #subscribe>div>div>h6>span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 600;
+        font-size: 16px;
+        color: #fff;
+        background-color: #009379;
+    }
+
+    #type {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 30px;
+        padding-right: 30px;
+        padding-bottom: 60px;
+        padding-left: 30px;
+        background-color: #F8D57E;
+    }
+
+    #type>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: #F8D57E;
+        gap: 20px;
+
+    }
+
+    #type>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        font-weight: 600;
+        background-color: #F8D57E;
+        text-align: center;
+        font-family: "Poppins";
+    }
+
+    #type>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #F8D57E;
+        font-family: "Mulish";
+
+    }
+
+    #type>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #F8D57E;
+    }
+
+    #type>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        border-radius: 13.5px;
+        background-color: none;
+
+    }
+
+    #footer {
+        display: flex;
+        justify-content: start;
+        align-items: flex-start;
+        flex-direction: column-reverse;
+        gap: 20px;
+        height: auto;
+        padding: 24px 20px;
+        background-color: #2D2D2D;
+
+    }
+
+    #footer>p {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 400;
+        background-color: #2D2D2D;
+        color: #fff;
+        font-family: "Mulish";
+    }
+
+    #footer>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        background-color: #2D2D2D;
+        color: #fff;
+    }
+
+    #footer>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #2D2D2D;
+        color: #fff;
+    }
+
+}
+
+/* tablet device breakpoint */
+
+@media screen and (min-width: 477px) and (max-width: 1024px) {
+    #navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 100%;
+        height: auto;
+        padding: 20px 30px;
+    }
+
+    #navbar .logo {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        width: 100%;
+        height: auto;
+        gap: 6px;
+    }
+
+    #navbar .logo p {
+        display: none;
+        align-items: center;
+        justify-content: start;
+        font-weight: 700;
+        font-size: 21px;
+        font-family: "Poppins";
+    }
+
+    #navbar .logo p span {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        font-weight: 400;
+        font-size: 21px;
+        font-family: "Poppins";
+    }
+
+    #navbar .navigation_menu {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        gap: 50px;
+    }
+
+    #navbar .navigation_menu>a {
+        display: none;
+    }
+
+    #navbar .highlighted {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #navbar .highlighted a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px 50px;
+        gap: 8px;
+        border-radius: 20px;
+        font-size: 16px;
+        font-weight: 600;
+        text-align: center;
+        background-color: #E5F4F2;
+    }
+
+    #navbar .highlighted #btn1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 600;
+        width: fit-content;
+        text-decoration: none;
+        text-align: center;
+        height: auto;
+
+    }
+
+    #navbar .highlighted #btn1 span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        background-color: transparent;
+        color: #fff;
+        text-align: center;
+        color: #009379;
+        gap: 8px;
+        width: 93px;
+        height: 24px;
+    }
+
+    #navbar .highlighted #btn2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        color: #fff;
+        background-color: #009379;
+        text-align: center;
+    }
+
+    #navbar .highlighted #btn2 img {
+        display: none;
+    }
+
+    #navbar .highlighted #btn2 span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        background-color: transparent;
+        color: #fff;
+        text-align: center;
+        gap: 8px;
+        width: 93px;
+        height: 24px;
+    }
+
+
+    #page1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 100px 32px;
+
+
+    }
+
+    #page1>#div1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+
+    }
+
+
+    #page1>#div1>h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 680px;
+    height: 182px; */
+        gap: 20px;
+        font-family: "Poppins";
+    }
+
+    #page1>#div1>h1>b {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 680px;
+    height: 130px; */
+        font-size: 50px;
+        font-weight: 700;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #page1>#div1>h3 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 680px;
+    height: 32px; */
+        font-size: 21px;
+        font-weight: 400;
+        padding-bottom: 20px;
+        text-align: center;
+    }
+
+    #page1>div>button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 30%;
+        height: 60px;
+        gap: 18px;
+        border-radius: 20px;
+        background-color: #009379;
+        color: white;
+        border: none;
+    }
+
+    #page1>div>button>span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #009379;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    #logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding-top: 40px;
+        padding-right: 32px;
+        padding-left: 32px;
+        border-top-width: 1px;
+        border-bottom-width: 1px;
+
+
+    }
+
+    #logo>div {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 32px;
+        padding-bottom: 32px;
+        border-top: 1px solid #D8D8D8;
+        border-bottom: 1px solid #D8D8D8;
+
+
+    }
+
+    #logo>div>img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        border-radius: 78.13px;
+    }
+
+    #features {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+        gap: 60px;
+        padding: 60px 30px;
+    }
+
+    #features .headline_subhead {
+        width: 100%;
+        height: auto;
+        gap: 20px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #features .headline_subhead #headline {
+        font-size: 38px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features .headline_subhead #subhead {
+        font-size: 16px;
+        font-weight: 400;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-family: "Muslin";
+    }
+
+    #features>.features_cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 30px;
+
+    }
+
+    #features>.features_cards>div {
+        justify-content: space-between;
+        padding: 40px 30px;
+        border-radius: 20px;
+        border-width: 1px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+        background-color: #fff;
+    }
+
+    #features>.features_cards>div>a>div {
+        gap: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: #fff;
+    }
+
+    #features>.features_cards>div>a>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>a>div>h2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        font-weight: 600;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features>.features_cards>div>a>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Mulish";
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>a>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 20px;
+        color: #009379;
+        border: none;
+        background-color: transparent;
+    }
+
+    #features>.features_cards>div>div {
+        gap: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+    }
+
+    #features>.features_cards>div>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>div>h2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        font-weight: 600;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features>.features_cards>div>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Mulish";
+
+    }
+
+    #features>.features_cards>div>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 20px;
+        color: #009379;
+        border: none;
+        background-color: transparent;
+    }
+
+
+    #metrics {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        /* width: 744px;
+    height: 442px; */
+        gap: 40px;
+        padding-top: 100px;
+        padding-right: 32px;
+        padding-bottom: 100px;
+        padding-left: 32px;
+        background-color: #fff;
+    }
+
+    #metrics>div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        /* width: 680px;
+    height: 111px; */
+        gap: 20px;
+        background-color: transparent;
+    }
+
+    #metrics>div>h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 467px;
+    height: 49px; */
+        font-size: 38px;
+        font-weight: 700;
+        text-align: center;
+        font-family: "Poppins";
+        background-color: transparent;
+    }
+
+    #metrics>div>p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 680px;
+    height: 42px; */
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        text-align: center;
+        font-family: "Mulish";
+        background-color: transparent;
+    }
+
+    #metrics>nav {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        /* background-color: #fff; */
+        background-color: transparent;
+
+    }
+
+    #metrics>nav>div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+        gap: 20px;
+        padding-left: 20px;
+        border-left-width: 4px;
+        background-color: transparent;
+
+    }
+
+    #metrics>nav>div>div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        /* width: 155px;
+    height: 70px; */
+        padding-left: 20px;
+        border-left-width: 4px;
+        border-left-style: solid;
+        border-color: #F8D57E;
+    }
+
+    #metrics>nav>div>div>h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 135px;
+    height: 49px; */
+        font-size: 38px;
+        font-weight: 700;
+        text-align: center;
+        font-family: "Poppins";
+    }
+
+    #metrics>nav>div>div>p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* width: 135px;
+    height: 21px; */
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        font-family: "Mulish";
+    }
+
+    #termonials {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        width: 100%;
+        /* width: 780px;
+    height: 974px; */
+        gap: 60px;
+        padding: 100px 32px;
+        background-color: #F8D57E;
+    }
+
+    #termonials>nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        /* width: 680px;
+    height: 142px; */
+        gap: 20px;
+        background-color: #F8D57E;
+
+    }
+
+    #termonials>nav>h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        /* width: 680px;
+    height: 98px; */
+        font-size: 38px;
+        font-weight: 700;
+        background-color: #F8D57E;
+        font-family: "Poppins";
+
+    }
+
+    #termonials>nav>p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #F8D57E;
+        font-family: "Mulish";
+
+    }
+
+    #termonials>div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+        background-color: #F8D57E;
+
+    }
+
+    #termonials>div>nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        border-radius: 20px;
+        border-width: 1px;
+        padding: 40px;
+        background-color: #fff;
+    }
+
+    #termonials>div>nav>div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+        gap: 16px;
+    }
+
+    #termonials>div>nav>div>img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+    }
+
+    #termonials>div>nav>div>h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+
+        background-color: transparent;
+    }
+
+    #termonials>div>nav>div>p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background-color: transparent;
+    }
+
+    #termonials>div>nav>div>div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        gap: 30px;
+        border-width: 1px;
+        border-radius: 20px;
+        padding: 40px;
+        background-color: #fff;
+    }
+
+    #termonials>div>nav>div>div>img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background-color: transparent;
+    }
+
+    #termonials>div>nav>div>div>h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-size: 21px;
+        font-weight: 600;
+        text-align: center;
+        background-color: transparent;
+        font-family: "Poppins";
+
+
+    }
+
+    #termonials>div>nav>div>div>p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: ;
+        font-size: 14px;
+        font-weight: 400;
+        text-align: center;
+        background-color: transparent;
+        font-family: "Mulish";
+    }
+
+    #term1>div>img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        text-align: center;
+        background-color: transparent;
+    }
+
+    #term1>div>p {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        font-family: "Mulish";
+        background-color: transparent;
+    }
+
+    #teams {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 60px;
+        padding-top: 100px;
+        padding-right: 32px;
+        padding-bottom: 100px;
+        padding-left: 32px;
+    }
+
+    #teams>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #teams>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 38px;
+        font-weight: 700;
+        font-family: "Poppins";
+    }
+
+    #teams>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Mulish";
+    }
+
+    #teams>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+    #teams>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        gap: 30px;
+        border-width: 1px;
+        border-radius: 20px;
+        padding-top: 40px;
+        padding-right: 30px;
+        padding-bottom: 40px;
+        padding-left: 30px;
+        background-color: #fff;
+    }
+
+    #teams>div>nav>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 16px;
+        background-color: #fff;
+
+    }
+
+    #teams>div>nav>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-size: 21px;
+        font-weight: 600;
+        background-color: #fff;
+        font-family: "Poppins";
+    }
+
+    #teams>div>nav>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #fff;
+        font-family: "Mulish";
+    }
+
+    #teams>div>nav>#div1>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 24px;
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        background-color: #fff;
+        font-family: "Mulish";
+
+    }
+
+    #teams>div>nav>#div2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        gap: 20px;
+        background-color: #fff;
+    }
+
+    #teams>div>nav>#div2>a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 83.33333587646484px;
+    height: 20px; */
+        font-size: 14px;
+        font-weight: 700;
+        color: #009379;
+        text-decoration: none;
+    }
+
+    #subscribe {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        padding-right: 32px;
+        padding-bottom: 100px;
+        padding-left: 32px;
+    }
+
+    #subscribe>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 680px;
+    height: 311px; */
+        width: 100%;
+        height: auto;
+        gap: 40px;
+        border-radius: 20px;
+        padding: 60px;
+        background-color: #E5F4F2;
+
+    }
+
+    #subscribe>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 50%;
+        height: auto;
+        /* width: 560px;
+    height: 91px; */
+        gap: 20px;
+        background-color: #E5F4F2;
+
+    }
+
+    #subscribe>div>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 560px;
+    height: 49px; */
+        font-size: 38px;
+        font-weight: 700;
+        text-align: center;
+        background-color: #E5F4F2;
+        font-family: "Poppins";
+    }
+
+    #subscribe>div>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 560px;
+    height: 22px; */
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        background-color: #E5F4F2;
+        font-family: "Mulish";
+    }
+
+    #subscribe>div>#input {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 60px;
+        gap: 12px;
+        border-radius: 20px;
+        border-width: 2px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+        padding-left: 20px;
+        background-color: #fff;
+    }
+
+    #subscribe>div>#input>input {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 208px;
+        height: 24px;
+        width: 100%;
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        background-color: #fff;
+        border: none;
+
+
+    }
+
+    #subscribe>div>#input>h6 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 210px; */
+        height: 60px;
+        gap: 8px;
+        border-radius: 20px;
+        padding-top: 16px;
+        padding-right: 50px;
+        padding-bottom: 16px;
+        padding-left: 50px;
+        background-color: #009379;
+    }
+
+    #subscribe>div>#input>h6>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 20px;
+        height: 20px;
+        background-color: #009379;
+    }
+
+    #subscribe>div>#input>h6>span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 82px;
+        height: 24px; */
+        font-size: 16px;
+        font-weight: 400;
+        color: #fff;
+        background-color: #009379;
+    }
+
+    #type {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 780px;
+    height: 1227px; */
+        gap: 60px;
+        padding-top: 50px;
+        padding-right: 32px;
+        padding-bottom: 100px;
+        padding-left: 32px;
+        background-color: #F8D57E;
+
+    }
+
+    #type>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 680px;
+    height: 182px; */
+        gap: 20px;
+        background-color: #F8D57E;
+    }
+
+    #type>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 680px;
+    height: 130px; */
+        font-size: 50px;
+        font-weight: 700;
+        text-align: center;
+        background-color: #F8D57E;
+        font-family: "Poppins";
+
+    }
+
+    #type>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-size: 21px;
+        font-weight: 400;
+        text-align: center;
+        background-color: #F8D57E;
+        font-family: "Mulish";
+
+    }
+
+    #type>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 600px;
+    height: 835px; */
+        background-color: #F8D57E;
+
+    }
+
+    #type>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 600px;
+        height: 835px; */
+        border-radius: 25.72px;
+        background-color: #F8D57E;
+    }
+
+    #footer {
+        display: flex;
+        align-items: center;
+        /* width: 780px;
+    height: 80px; */
+        justify-content: space-between;
+        padding-top: 24px;
+        padding-right: 30px;
+        padding-bottom: 24px;
+        padding-left: 30px;
+        background-color: #2D2D2D;
+
+    }
+
+    #footer>p {
+        /* width: 243px;
+        height: 20px; */
+        font-size: 14px;
+        font-weight: 400;
+        background-color: #2D2D2D;
+        color: #fff;
+        text-align: center;
+        font-family: "Mulish";
+    }
+
+    #footer>div {
+        display: flex;
+        align-items: center;
+        width: 176px;
+        height: 32px;
+        gap: 16px;
+        background-color: #2D2D2D;
+
+    }
+
+    #footer>div>img {
+        display: flex;
+        align-items: center;
+        width: 32px;
+        height: 32px;
+
+        background-color: #2D2D2D;
+
+    }
+
+}
+
+/* desktop device breakpoint */
+
+@media screen and (min-width: 1024px) {
+
+    #navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 100%;
+        height: auto;
+        padding: 20px 50px;
+    }
+
+    #navbar .logo {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        width: 100%;
+        height: auto;
+        gap: 6px;
+    }
+
+    #navbar .logo p {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        font-weight: 700;
+        font-size: 21px;
+        font-family: "Poppins";
+    }
+
+    #navbar .logo p span {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        font-weight: 400;
+        font-size: 21px;
+        font-family: "Poppins";
+    }
+
+    #navbar .navigation_menu {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        gap: 50px;
+    }
+
+    #navbar .navigation_menu>a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        gap: 8px;
+        border-radius: 20px;
+        font-size: 16px;
+        font-weight: 600;
+        color: #009379;
+        background-color: #fff;
+        text-decoration: none;
+    }
+
+    #navbar .highlighted {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #navbar .highlighted a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px 50px;
+        gap: 8px;
+        border-radius: 20px;
+        font-size: 16px;
+        font-weight: 600;
+        text-align: center;
+        background-color: #E5F4F2;
+    }
+
+    #navbar .highlighted #btn1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #009379;
+        text-decoration: none;
+        text-align: center;
+        gap: 8px;
+        border-radius: 20px;
+        padding: 16px 50px;
+    }
+
+    #navbar .highlighted #btn1 span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 600;
+        width: 93px;
+        height: 24px;
+        color: #009379;
+        background-color: transparent;
+    }
+
+    #navbar .highlighted #btn2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px;
+        padding: 16px 50px;
+        background-color: #009379;
+
+    }
+
+    #navbar .highlighted #btn2 span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: none;
+        background-color: transparent;
+        color: #fff;
+        text-align: center;
+        gap: 8px;
+        width: 93px;
+        height: 24px;
+    }
+
+    #navbar .highlighted #btn2 img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: transparent;
+
+    }
+
+    #page1 {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 100%;
+        gap: 40px;
+        padding-top: 120px;
+        padding-right: 55px;
+        padding-bottom: 60px;
+        padding-left: 55px;
+
+    }
+
+    #page1>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    #page1>div>h1>b {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #2D2D2D;
+        font-weight: 700;
+        font-size: 90px;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #page1>div>h3 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #2D2D2D;
+        font-weight: 400;
+        font-size: 28px;
+        text-align: center;
+        font-family: "Poppins";
+    }
+
+    #page1>div>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        padding: 16px 50px;
+        background-color: #009379;
+        border: none;
+    }
+
+    #page1>div>button>span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #009379;
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+
+
+    #logo {
+        padding-top: 60px;
+        padding-right: 55px;
+        padding-left: 55px;
+        border-top-width: 1px;
+        border-bottom-width: 1px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    #logo>div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 1170px;
+        height: 144px;
+        border-top: 1px solid #D8D8D8;
+        border-bottom: 1px solid #D8D8D8;
+
+    }
+
+    #logo>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 64px;
+        height: 64px;
+
+    }
+
+    #features {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+        gap: 60px;
+        padding: 120px 55px;
+
+    }
+
+    #features .headline_subhead {
+        gap: 20px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #features .headline_subhead #headline {
+        font-size: 38px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features .headline_subhead #subhead {
+        font-size: 16px;
+        font-weight: 400;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        font-family: "Muslin";
+    }
+
+    #features>.features_cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 30px;
+
+    }
+
+    #features>.features_cards>div {
+        justify-content: space-between;
+        padding: 40px 30px;
+        border-radius: 20px;
+        border-width: 1px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 30px;
+        background-color: #fff;
+        width: 30%;
+        /* width: 370px;
+        height: 384px; */
+
+
+    }
+
+    #features>.features_cards>div>a>div {
+        gap: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: #fff;
+    }
+
+    #features>.features_cards>div>a>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>a>div>h2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        font-weight: 600;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features>.features_cards>div>a>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Mulish";
+
+
+    }
+
+    #features>.features_cards>div>a>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 20px;
+        color: #009379;
+        border: none;
+        background-color: transparent;
+    }
+
+    #features>.features_cards>div>div {
+        gap: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        background-color: transparent;
+    }
+
+    #features>.features_cards>div>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        padding: 20px;
+        background-color: transparent;
+
+    }
+
+    #features>.features_cards>div>div>h2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 28px;
+        font-weight: 600;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Poppins";
+
+    }
+
+    #features>.features_cards>div>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: transparent;
+        text-align: center;
+        font-family: "Mulish";
+
+    }
+
+    #features>.features_cards>div>button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        border-radius: 20px;
+        color: #009379;
+        border: none;
+        background-color: transparent;
+    }
+
+
+    #metrics {
+        /* max-width: 100%;
+    height: auto; */
+        gap: 60px;
+        padding-top: 100px;
+        padding-right: 55px;
+        padding-bottom: 100px;
+        padding-left: 55px;
+        display: grid;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #metrics>div {
+        width: 100%;
+        gap: 20px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #metrics>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 38px;
+        font-weight: 700;
+        font-family: "Poppins";
+
+    }
+
+    #metrics>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-family: "Mulish";
+        font-size: 16px;
+        font-weight: 400;
+
+    }
+
+    #metrics>nav>div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        align-self: stretch;
+        height: auto;
+        width: 1170px;
+        gap: 30px;
+
+    }
+
+    #metrics>nav>div>div {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        height: auto;
+        overflow: hidden;
+        padding: 0px 0px 0px 20px;
+        position: relative;
+        border-left-style: solid;
+        border-left-width: 4px;
+        border-color: #F2BFAF;
+    }
+
+    #metrics>nav>div>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 38Px;
+        font-weight: 700;
+        font-family: "Poppins";
+    }
+
+    #metrics>nav>div>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        /* width: 250px;
+    height: 21px; */
+        font-size: 16Px;
+        font-weight: 400;
+        font-family: "Mulish";
+    }
+
+    #termonials {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 100%;
+        height: auto; */
+        gap: 60px;
+        padding-top: 120px;
+        padding-right: 55px;
+        padding-bottom: 120px;
+        padding-left: 55px;
+        background-color: #F8D57E;
+    }
+
+    #termonials>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        background-color: #F8D57E;
+    }
+
+    #termonials>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 1170px;
+    height: 49px; */
+        font-size: 38px;
+        font-weight: 700;
+        background-color: #F8D57E;
+        font-family: "Poppins";
+    }
+
+    #termonials>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: #F8D57E;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Mulish";
+    }
+
+    #termonials>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 30px;
+        padding: 40px;
+        background-color: #F8D57E
+    }
+
+    #termonials>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        width: 53%;
+        height: auto;
+        gap: 30px;
+        border-radius: 20px;
+        border-width: 1px;
+        padding: 40px;
+        background-color: #fff;
+    }
+
+    #termonials>div>nav>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 16px;
+        background-color: transparent;
+    }
+
+
+    #termonials>div>nav>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 120px;
+        height: 120px; */
+        background-color: transparent;
+
+    }
+
+    #termonials>div>nav>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        font-size: 21px;
+        font-weight: 600;
+        gap: 20px;
+        background-color: transparent;
+        font-family: "Poppins";
+    }
+
+    #termonials>div>nav>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+        font-size: 14px;
+        font-weight: 600;
+        background-color: transparent;
+        font-family: "Mulish";
+        white-space: nowrap;
+    }
+
+    #termonials>div>nav>div>div {
+        /* width: 280px;
+    height: 143.08460998535156px; */
+        gap: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: transparent;
+    }
+
+    #termonials>div>nav>div>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: transparent;
+        gap: 5px;
+    }
+
+    #termonials>div>nav>div>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: transparent;
+        /* width: 280px;
+    height: 23.08460807800293px; */
+        gap: 5px;
+    }
+
+    #termonials>div>nav>div>div>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        /* width: 280px;
+        height: 96px; */
+        font-size: 16px;
+        font-weight: 400;
+        background-color: transparent;
+        font-family: "Mulish";
+    }
+
+    #teams {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        max-width: 100%;
+        height: auto;
+        gap: 60px;
+        padding-top: 120px;
+        padding-right: 55px;
+        padding-bottom: 120px;
+        padding-left: 55px;
+        background-color: #F8F9FF;
+    }
+
+    #teams>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 1170px;
+        height: 93px;
+        gap: 20px;
+        background-color: #F8F9FF;
+    }
+
+    #teams>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 1170px;
+        height: 24px;
+        font-size: 38px;
+        font-weight: 700;
+        background-color: #F8F9FF;
+        font-family: "Poppins";
+    }
+
+    #teams>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 1170px;
+        height: 24px;
+        background-color: #F8F9FF;
+        font-size: 16px;
+        font-weight: 400;
+        font-family: "Mulish";
+    }
+
+    #teams>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        background-color: #F8F9FF;
+    }
+
+    #teams>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 30%;
+        height: auto;
+        gap: 30px;
+        padding: 40px 30px;
+        border-radius: 20px;
+        border-width: 1px;
+
+        background-color: #fff;
+    }
+
+    #teams>div>nav>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 310px;
+        height: 169px; */
+        gap: 16px;
+        background-color: #fff;
+    }
+
+    #teams>div>nav>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 100px;
+        height: 100px; */
+        border-radius: 100px;
+        background-color: #fff;
+
+    }
+
+    #teams>div>nav>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 310px;
+        height: 27px; */
+        font-size: 21px;
+        font-weight: 400;
+        background-color: #fff;
+        font-family: "Poppins";
+    }
+
+    #teams>div>nav>#div1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 310px;
+        height: 78px; */
+        gap: 24px;
+        background-color: #fff;
+    }
+
+    #teams>div>nav>#div1>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 310px;
+        height: 78px; */
+        font-size: 16px;
+        font-weight: 400;
+        text-align: center;
+        background-color: #fff;
+        font-family: "Mulish";
+    }
+
+    #teams>div>nav>#div2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        /* width: 310px;
+        height: 20px; */
+        gap: 20px;
+        background-color: #fff;
+    }
+
+    #teams>div>nav>#div2>a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 83.33333587646484px;
+        height: 20px; */
+        opacity: 1;
+        font-family: "Poppins";
+        color: #009379;
+        font-size: 14px;
+        font-weight: 700;
+        text-decoration-line: none;
+        background-color: #fff;
+
+    }
+
+    #subscribe {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+        height: auto;
+        padding-right: 55px;
+        padding-bottom: 120px;
+        padding-left: 55px;
+
+        background-color: #F8F9FF;
+    }
+
+    #subscribe>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        gap: 40px;
+        padding: 60px 120px;
+        border-radius: 20px;
+        background-color: #E5F4F2;
+
+    }
+
+    #subscribe>div>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* width: 930px;
+    height: 91px; */
+        gap: 20px;
+        background-color: #E5F4F2;
+    }
+
+    #subscribe>div>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        font-size: 38px;
+        font-weight: 700;
+        background-color: #E5F4F2;
+        font-family: "Poppins";
+    }
+
+    #subscribe>div>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #E5F4F2;
+        font-family: "Mulish";
+    }
+
+    #subscribe>div>div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        width: 450px;
+        height: 60px;
+        gap: 12px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+        padding-left: 20px;
+        border-radius: 20px;
+        border-width: 2px;
+        background-color: #fff;
+
+    }
+
+    #subscribe>div>div>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 208px;
+        height: 60px;
+        font-size: 16px;
+        font-weight: 400;
+        background-color: #fff;
+        font-family: "Poppins";
+
+    }
+
+    #subscribe>div>#input>input {
+        border: none;
+        background-color: #fff;
+    }
+
+    #subscribe>div>div>h6 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 210px;
+        height: 60px;
+        gap: 8px;
+        padding-top: 16px;
+        padding-right: 50px;
+        padding-bottom: 16px;
+        padding-left: 50px;
+        border-radius: 20px;
+        background-color: #009379;
+        font-family: "Poppins";
+    }
+
+    #subscribe>div>div>h6>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 20px;
+        height: 20px;
+        background-color: #009379;
+    }
+
+    #subscribe>div>div>h6>span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        max-width: 82px;
+        height: 24px;
+        background-color: #009379;
+        color: #fff;
+        font-family: "Poppins";
+    }
+
+    #type {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        gap: 60px;
+        padding-top: 120px;
+        padding-right: 55px;
+        padding-bottom: 120px;
+        padding-left: 55px;
+        background-color: #F8D57E;
+    }
+
+    #type>nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: #F8D57E;
+        /* width: 1170px;
+    height: 117px; */
+        gap: 20px;
+
+    }
+
+    #type>nav>h1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 50px;
+        text-align: center;
+        font-weight: 700;
+        font-family: "Poppins";
+        background-color: #F8D57E;
+    }
+
+    #type>nav>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 21px;
+        font-weight: 400;
+        font-family: "Mulish";
+        background-color: #F8D57E;
+    }
+
+    #type>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 895px;
+    height: 546px; */
+        border-radius: 20px;
+        /* background-color: #fff; */
+    }
+
+    #type>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        top: 43px;
+        left: 15.5px;
+
+    }
+
+    #footer {
+        max-width: 100%;
+        /* height: 80px; */
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 24px;
+        padding-right: 60px;
+        padding-bottom: 24px;
+        padding-left: 60px;
+        background-color: #2D2D2D;
+
+    }
+
+    #footer>p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 240px;
+        height: 20px; */
+        font-size: 14px;
+        font-weight: 400;
+        background-color: #2D2D2D;
+        color: #fff;
+        font-family: "Mulish";
+    }
+
+    #footer>div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* width: 176px;
+        height: 32px; */
+        gap: 16px;
+        background-color: #2D2D2D;
+        color: #fff;
+    }
+
+    #footer>div>img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 32px;
+        height: 32px;
+        background-color: #2D2D2D;
+        color: #fff;
+    }
+}
